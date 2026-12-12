@@ -1,6 +1,6 @@
 {% set name = "zeep" %}
-{% set version = "4.3.3" %}
-{% set sha256 = "99d5059f92f721020998695fd9c85289ccb03ec5a2398ad49c6dbe43f19cfb94" %}
+{% set version = "5.0.0" %}
+{% set sha256 = "d8b0a97861dd59b1dc31c58b82a500b07a584e82f7668d5955d995f2527bc5b3" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
